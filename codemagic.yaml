@@ -1,0 +1,51 @@
+workflows:
+  shinshadi-radar-ios:
+    name: Build ShinShadi Radar iOS (.ipa)
+    max_build_duration: 30
+    instance_type: mac_mini_m2
+
+    triggering:
+      events:
+        - push
+      branch_patterns:
+        - pattern: main
+          include: true
+
+    environment:
+      xcode: latest
+      vars:
+        XCODE_PROJECT: "ios/ShinShadiRadar/ShinShadiRadar.xcodeproj"
+        XCODE_SCHEME: "ShinShadiRadar"
+
+    scripts:
+      - name: Check Xcode toolchain
+        script: |
+          xcodebuild -version
+
+      - name: Build unsigned iOS app + Widgets + Control Center (arm64 device)
+        script: |
+          xcodebuild \
+            -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            clean build
+
+      - name: Verify embedded Widget & Control Center extension and package IPA
+        script: |
+          APP_PATH="build/Build/Products/Release-iphoneos/ShinShadiRadar.app"
+          test -d "$APP_PATH"
+          test -d "$APP_PATH/PlugIns/ShinShadiRadarWidgets.appex"
+          rm -rf Payload ShinShadiRadar-unsigned.ipa
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -r ShinShadiRadar-unsigned.ipa Payload
+          ls -lh ShinShadiRadar-unsigned.ipa
+
+    artifacts:
+      - ShinShadiRadar-unsigned.ipa
