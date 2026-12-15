@@ -6,20 +6,28 @@ on:
       runner:
         description: "macOS runner"
         required: false
-        default: "macos-15-intel"
+        default: "macos-latest"
         type: choice
         options:
-          - macos-15-intel
-          - macos-26-intel
           - macos-latest
+          - macos-26-intel
+          - macos-15-intel
+          - macos-15
+          - macos-14
   push:
     paths:
       - "ios/ShinShadiRadar/**"
       - ".github/workflows/ios-build.yml"
 
 jobs:
+  runner-probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify hosted runners active
+        run: echo "Hosted runner probe OK"
+
   build-ios:
-    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
+    runs-on: ${{ inputs.runner || 'macos-latest' }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -32,24 +40,37 @@ jobs:
       - name: Build unsigned iOS app + Widgets + Control Center
         working-directory: ios/ShinShadiRadar
         run: |
+          set +e
           xcodebuild \
             -project ShinShadiRadar.xcodeproj \
             -scheme ShinShadiRadar \
             -configuration Release \
+            -sdk iphoneos \
             -destination 'generic/platform=iOS' \
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
-            clean build
+            clean build 2>&1 | tee xcodebuild.log
+          STATUS=${PIPESTATUS[0]}
+          if [ "$STATUS" -ne 0 ]; then
+            grep -E "error:|fatal error:|BUILD FAILED|xcodebuild:" xcodebuild.log | head -n 20 | while IFS= read -r line; do
+              echo "::error::$line"
+            done
+            exit "$STATUS"
+          fi
 
       - name: Package unsigned IPA
         working-directory: ios/ShinShadiRadar
         run: |
-          test -d build/Build/Products/Release-iphoneos/ShinShadiRadar.app/PlugIns/ShinShadiRadarWidgets.appex
+          APP_PATH="build/Build/Products/Release-iphoneos/ShinShadiRadar.app"
+          test -d "$APP_PATH"
+          test -d "$APP_PATH/PlugIns/ShinShadiRadarWidgets.appex"
+          rm -rf Payload ShinShadiRadar-unsigned.ipa
           mkdir -p Payload
-          cp -R build/Build/Products/Release-iphoneos/ShinShadiRadar.app Payload/
+          cp -R "$APP_PATH" Payload/
           zip -r ShinShadiRadar-unsigned.ipa Payload
+          ls -lh ShinShadiRadar-unsigned.ipa
 
       - name: Upload unsigned IPA artifact
         uses: actions/upload-artifact@v4
