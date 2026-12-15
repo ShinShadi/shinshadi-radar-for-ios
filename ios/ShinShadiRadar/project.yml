@@ -1,0 +1,85 @@
+name: ShinShadiRadar
+options:
+  bundleIdPrefix: com.shinshadi
+  deploymentTarget:
+    iOS: "18.0"
+  xcodeVersion: "16.0"
+  developmentLanguage: ar
+
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+
+targets:
+  ShinShadiRadar:
+    type: application
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: App
+        excludes:
+          - Info.plist
+          - ShinShadiRadar.entitlements
+      - path: Shared
+    info:
+      path: App/Info.plist
+    entitlements:
+      path: App/ShinShadiRadar.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shinshadi.radar
+        INFOPLIST_FILE: App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: App/ShinShadiRadar.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        PRODUCT_NAME: ShinShadiRadar
+    dependencies:
+      - target: ShinShadiRadarWidgets
+        embed: true
+
+  ShinShadiRadarWidgets:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: Widgets
+        excludes:
+          - Info.plist
+          - ShinShadiRadarWidgets.entitlements
+      - path: Shared
+    info:
+      path: Widgets/Info.plist
+    entitlements:
+      path: Widgets/ShinShadiRadarWidgets.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shinshadi.radar.widgets
+        INFOPLIST_FILE: Widgets/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Widgets/ShinShadiRadarWidgets.entitlements
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME: WidgetBackground
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/Frameworks"
+          - "@executable_path/../../Frameworks"
+        PRODUCT_NAME: ShinShadiRadarWidgets
+    dependencies:
+      - sdk: WidgetKit.framework
+      - sdk: SwiftUI.framework
+      - sdk: AppIntents.framework
+
+schemes:
+  ShinShadiRadar:
+    build:
+      targets:
+        ShinShadiRadar: all
+        ShinShadiRadarWidgets: all
+    run:
+      config: Debug
+    archive:
+      config: Release

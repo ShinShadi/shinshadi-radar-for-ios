@@ -1,0 +1,485 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		418B4807EF83096A14C703AF /* RadarConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27D1EBAEE18265026D7D18FF /* RadarConfig.swift */; };
+		A517D797032567A8A571CCEC /* RadarConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27D1EBAEE18265026D7D18FF /* RadarConfig.swift */; };
+		5826A06C31F31776C6D01CB6 /* RadarModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E764513E969F82E8943A8BB8 /* RadarModels.swift */; };
+		44668504F22B3CCD45723562 /* RadarModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E764513E969F82E8943A8BB8 /* RadarModels.swift */; };
+		49E6A6070BA3DDB0BE685984 /* RadarTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331F24ADF783D43847BE0D24 /* RadarTheme.swift */; };
+		8D953B611D11143565452BFB /* RadarTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331F24ADF783D43847BE0D24 /* RadarTheme.swift */; };
+		C86E9CAB74D1930C223FF76C /* RadarStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D39027161AEC214FBCE0A7E0 /* RadarStore.swift */; };
+		6120BCE95A0123BE4B69C733 /* RadarStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D39027161AEC214FBCE0A7E0 /* RadarStore.swift */; };
+		36F0D1909926C41C813CF29F /* RadarAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5DC297FEB54EB2ECB33DF34 /* RadarAppIntents.swift */; };
+		0D8008B156BB90BEBABD4AD8 /* RadarAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5DC297FEB54EB2ECB33DF34 /* RadarAppIntents.swift */; };
+		03D236CF3ACFD307F8C5EC98 /* ShinShadiRadarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61C26B2EDD2F394133BC1E71 /* ShinShadiRadarApp.swift */; };
+		FCA6AC828BC18CDBE71137ED /* RadarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D44E18C399A64275336CB6C /* RadarViewModel.swift */; };
+		4830840523E3B489BB9240C8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 868C15A87EBD8C89A3F347D6 /* ContentView.swift */; };
+		779767F6921E6F570C6F7044 /* ArticleDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC1E3CC06379E94985DC7C7B /* ArticleDetailSheet.swift */; };
+		8A6BEF17746A8BA4F2AC71DF /* PublishArticleSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B1B044C33529088D6531363 /* PublishArticleSheet.swift */; };
+		ACF0663B4E6DA1F130EB83FB /* WebRadarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53808C458C549CBB0D913540 /* WebRadarView.swift */; };
+		DA3992CBE8753AAC86DF0127 /* ShinShadiRadarWidgetsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A07B82ED8B57755B88A6784 /* ShinShadiRadarWidgetsBundle.swift */; };
+		2CE9DB838DB29D5B77D1E9A3 /* RadarFeedWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7964F3A7DC2DE72D3EFE265B /* RadarFeedWidget.swift */; };
+		82C363F163F710EF1C2A482F /* RatingsRadarWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFDFD29361B2184C25787D41 /* RatingsRadarWidget.swift */; };
+		F169D000624FFD5B607C1A5F /* RadarControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8FD03CCAEEF9AE32177A472 /* RadarControls.swift */; };
+		2A85EDBAD1A97CD2CAF4C07B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A25A2124BBB5E9B0F0C13917 /* Assets.xcassets */; };
+		72997D3C2A2C41311326D522 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F300B8549C28390BCC16995F /* Assets.xcassets */; };
+		CBA04ED206E50789A4F60DC9 /* ShinShadiRadarWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FC74783168EDB5F5A6AFEF10 /* ShinShadiRadarWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D393165E901C127A430BC161 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DCA805FE7CCADA756B8306D /* WidgetKit.framework */; };
+		52EDB11D2B5E4D25C92C9525 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B1FC4AC5A9A63CE864F96927 /* SwiftUI.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EF0DF44F673EEE19569BF5B4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C685891D1C7DC9D8CA0AB8B9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1523B9B6A9BE7F9013045A79;
+			remoteInfo = ShinShadiRadarWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F1F27C1CC58E6035D51D62F1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CBA04ED206E50789A4F60DC9 /* ShinShadiRadarWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		27D1EBAEE18265026D7D18FF /* RadarConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarConfig.swift; sourceTree = "<group>"; };
+		E764513E969F82E8943A8BB8 /* RadarModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarModels.swift; sourceTree = "<group>"; };
+		331F24ADF783D43847BE0D24 /* RadarTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarTheme.swift; sourceTree = "<group>"; };
+		D39027161AEC214FBCE0A7E0 /* RadarStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarStore.swift; sourceTree = "<group>"; };
+		A5DC297FEB54EB2ECB33DF34 /* RadarAppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarAppIntents.swift; sourceTree = "<group>"; };
+		61C26B2EDD2F394133BC1E71 /* ShinShadiRadarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShinShadiRadarApp.swift; sourceTree = "<group>"; };
+		1D44E18C399A64275336CB6C /* RadarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarViewModel.swift; sourceTree = "<group>"; };
+		868C15A87EBD8C89A3F347D6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BC1E3CC06379E94985DC7C7B /* ArticleDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleDetailSheet.swift; sourceTree = "<group>"; };
+		0B1B044C33529088D6531363 /* PublishArticleSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PublishArticleSheet.swift; sourceTree = "<group>"; };
+		53808C458C549CBB0D913540 /* WebRadarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebRadarView.swift; sourceTree = "<group>"; };
+		6A07B82ED8B57755B88A6784 /* ShinShadiRadarWidgetsBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShinShadiRadarWidgetsBundle.swift; sourceTree = "<group>"; };
+		7964F3A7DC2DE72D3EFE265B /* RadarFeedWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarFeedWidget.swift; sourceTree = "<group>"; };
+		BFDFD29361B2184C25787D41 /* RatingsRadarWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingsRadarWidget.swift; sourceTree = "<group>"; };
+		C8FD03CCAEEF9AE32177A472 /* RadarControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarControls.swift; sourceTree = "<group>"; };
+		1E2FADA320661BCC18CA4760 /* ShinShadiRadar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShinShadiRadar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC74783168EDB5F5A6AFEF10 /* ShinShadiRadarWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShinShadiRadarWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A25A2124BBB5E9B0F0C13917 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0BF0DA461011FB9891EE1D8C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D5FD23B1D5640A093F58B217 /* ShinShadiRadar.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShinShadiRadar.entitlements; sourceTree = "<group>"; };
+		F300B8549C28390BCC16995F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EC0D1C7CE1E7C4412A7734C1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6F93EEDD73335E025FE35688 /* ShinShadiRadarWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShinShadiRadarWidgets.entitlements; sourceTree = "<group>"; };
+		7DCA805FE7CCADA756B8306D /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		B1FC4AC5A9A63CE864F96927 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		06D47835E00301696F24957A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF654785BE30CA130758F1F8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D393165E901C127A430BC161 /* WidgetKit.framework in Frameworks */,
+				52EDB11D2B5E4D25C92C9525 /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FAE05F0A64BBBFD6F6AF5E5B = {
+			isa = PBXGroup;
+			children = (
+				98EE7CC83292157FE52CC71F /* App */,
+				27A2147C0764B54DCCAAC54B /* Shared */,
+				D3EF2A499A2B413B39A7F105 /* Widgets */,
+				9EFC852FE274D160880F6073 /* Frameworks */,
+				FE6A75544ED1B40C1A48DA47 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		98EE7CC83292157FE52CC71F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				61C26B2EDD2F394133BC1E71 /* ShinShadiRadarApp.swift */,
+				1D44E18C399A64275336CB6C /* RadarViewModel.swift */,
+				868C15A87EBD8C89A3F347D6 /* ContentView.swift */,
+				BC1E3CC06379E94985DC7C7B /* ArticleDetailSheet.swift */,
+				0B1B044C33529088D6531363 /* PublishArticleSheet.swift */,
+				53808C458C549CBB0D913540 /* WebRadarView.swift */,
+				A25A2124BBB5E9B0F0C13917 /* Assets.xcassets */,
+				0BF0DA461011FB9891EE1D8C /* Info.plist */,
+				D5FD23B1D5640A093F58B217 /* ShinShadiRadar.entitlements */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		27A2147C0764B54DCCAAC54B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				27D1EBAEE18265026D7D18FF /* RadarConfig.swift */,
+				E764513E969F82E8943A8BB8 /* RadarModels.swift */,
+				331F24ADF783D43847BE0D24 /* RadarTheme.swift */,
+				D39027161AEC214FBCE0A7E0 /* RadarStore.swift */,
+				A5DC297FEB54EB2ECB33DF34 /* RadarAppIntents.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		D3EF2A499A2B413B39A7F105 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				6A07B82ED8B57755B88A6784 /* ShinShadiRadarWidgetsBundle.swift */,
+				7964F3A7DC2DE72D3EFE265B /* RadarFeedWidget.swift */,
+				BFDFD29361B2184C25787D41 /* RatingsRadarWidget.swift */,
+				C8FD03CCAEEF9AE32177A472 /* RadarControls.swift */,
+				F300B8549C28390BCC16995F /* Assets.xcassets */,
+				EC0D1C7CE1E7C4412A7734C1 /* Info.plist */,
+				6F93EEDD73335E025FE35688 /* ShinShadiRadarWidgets.entitlements */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		9EFC852FE274D160880F6073 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7DCA805FE7CCADA756B8306D /* WidgetKit.framework */,
+				B1FC4AC5A9A63CE864F96927 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FE6A75544ED1B40C1A48DA47 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1E2FADA320661BCC18CA4760 /* ShinShadiRadar.app */,
+				FC74783168EDB5F5A6AFEF10 /* ShinShadiRadarWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		050DFF9EC4155AA437A8D229 /* ShinShadiRadar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF2EDE9B9224B57E5687F9DD /* Build configuration list for PBXNativeTarget "ShinShadiRadar" */;
+			buildPhases = (
+				22007966F5174079E0DC4821 /* Sources */,
+				06D47835E00301696F24957A /* Frameworks */,
+				D4EABB419B1B20EDA1DC5D37 /* Resources */,
+				F1F27C1CC58E6035D51D62F1 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EC09D2D1AE645BA564349545 /* PBXTargetDependency */,
+			);
+			name = ShinShadiRadar;
+			productName = ShinShadiRadar;
+			productReference = 1E2FADA320661BCC18CA4760 /* ShinShadiRadar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1523B9B6A9BE7F9013045A79 /* ShinShadiRadarWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 14D53EAA54C4376F4ACFC084 /* Build configuration list for PBXNativeTarget "ShinShadiRadarWidgets" */;
+			buildPhases = (
+				2414B8F1A7E138426C001FC3 /* Sources */,
+				AF654785BE30CA130758F1F8 /* Frameworks */,
+				B8B83178B84BA10DB3CB6979 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShinShadiRadarWidgets;
+			productName = ShinShadiRadarWidgets;
+			productReference = FC74783168EDB5F5A6AFEF10 /* ShinShadiRadarWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C685891D1C7DC9D8CA0AB8B9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					050DFF9EC4155AA437A8D229 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					1523B9B6A9BE7F9013045A79 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 7351B1FD72F07CB763274FB3 /* Build configuration list for PBXProject "ShinShadiRadar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ar;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ar,
+				en,
+				Base,
+			);
+			mainGroup = FAE05F0A64BBBFD6F6AF5E5B;
+			productRefGroup = FE6A75544ED1B40C1A48DA47 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				050DFF9EC4155AA437A8D229 /* ShinShadiRadar */,
+				1523B9B6A9BE7F9013045A79 /* ShinShadiRadarWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D4EABB419B1B20EDA1DC5D37 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A85EDBAD1A97CD2CAF4C07B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8B83178B84BA10DB3CB6979 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				72997D3C2A2C41311326D522 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		22007966F5174079E0DC4821 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				418B4807EF83096A14C703AF /* RadarConfig.swift in Sources */,
+				5826A06C31F31776C6D01CB6 /* RadarModels.swift in Sources */,
+				49E6A6070BA3DDB0BE685984 /* RadarTheme.swift in Sources */,
+				C86E9CAB74D1930C223FF76C /* RadarStore.swift in Sources */,
+				36F0D1909926C41C813CF29F /* RadarAppIntents.swift in Sources */,
+				03D236CF3ACFD307F8C5EC98 /* ShinShadiRadarApp.swift in Sources */,
+				FCA6AC828BC18CDBE71137ED /* RadarViewModel.swift in Sources */,
+				4830840523E3B489BB9240C8 /* ContentView.swift in Sources */,
+				779767F6921E6F570C6F7044 /* ArticleDetailSheet.swift in Sources */,
+				8A6BEF17746A8BA4F2AC71DF /* PublishArticleSheet.swift in Sources */,
+				ACF0663B4E6DA1F130EB83FB /* WebRadarView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2414B8F1A7E138426C001FC3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A517D797032567A8A571CCEC /* RadarConfig.swift in Sources */,
+				44668504F22B3CCD45723562 /* RadarModels.swift in Sources */,
+				8D953B611D11143565452BFB /* RadarTheme.swift in Sources */,
+				6120BCE95A0123BE4B69C733 /* RadarStore.swift in Sources */,
+				0D8008B156BB90BEBABD4AD8 /* RadarAppIntents.swift in Sources */,
+				DA3992CBE8753AAC86DF0127 /* ShinShadiRadarWidgetsBundle.swift in Sources */,
+				2CE9DB838DB29D5B77D1E9A3 /* RadarFeedWidget.swift in Sources */,
+				82C363F163F710EF1C2A482F /* RatingsRadarWidget.swift in Sources */,
+				F169D000624FFD5B607C1A5F /* RadarControls.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EC09D2D1AE645BA564349545 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1523B9B6A9BE7F9013045A79 /* ShinShadiRadarWidgets */;
+			targetProxy = EF0DF44F673EEE19569BF5B4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		65EFAADB0E5E3B30F0038353 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		03BE2076DAAB98E0B1994600 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.10;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5E24666B249B7AE252EF8C97 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = App/ShinShadiRadar.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shinshadi.radar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		120D9ACDEC041082C5339B63 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = App/ShinShadiRadar.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shinshadi.radar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A9A51E3223EF3D76F37E017E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = Widgets/ShinShadiRadarWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shinshadi.radar.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		93D1D7AE67AB57F0BEAC0FD3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = Widgets/ShinShadiRadarWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shinshadi.radar.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7351B1FD72F07CB763274FB3 /* Build configuration list for PBXProject "ShinShadiRadar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65EFAADB0E5E3B30F0038353 /* Debug */,
+				03BE2076DAAB98E0B1994600 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF2EDE9B9224B57E5687F9DD /* Build configuration list for PBXNativeTarget "ShinShadiRadar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E24666B249B7AE252EF8C97 /* Debug */,
+				120D9ACDEC041082C5339B63 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		14D53EAA54C4376F4ACFC084 /* Build configuration list for PBXNativeTarget "ShinShadiRadarWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9A51E3223EF3D76F37E017E /* Debug */,
+				93D1D7AE67AB57F0BEAC0FD3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C685891D1C7DC9D8CA0AB8B9 /* Project object */;
+}
