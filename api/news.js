@@ -30,11 +30,10 @@ const RSS_FEEDS = [
   { category: 'entertainment', subCategory: 'cinema', source: 'IGN Movies', url: 'https://feeds.feedburner.com/ign/movies-all', limit: 4 },
   { category: 'entertainment', subCategory: 'cinema', source: 'Variety Cinema', url: 'https://variety.com/v/film/feed/', limit: 4 },
 
-  // 4. PC — 10 مصادر (4 حالية + 6 جديدة)
-  { category: 'pc', subCategory: 'hardware', source: "Tom's Hardware", url: 'https://www.tomshardware.com/feeds/all', limit: 4 },
+  // 4. PC — 9 مصادر (هاردوير وألعاب الـ PC — تم فصل الـ AI والطباعة 3D لقسم مستقل)
+  { category: 'pc', subCategory: 'hardware', source: "Tom's Hardware", url: 'https://www.tomshardware.com/feeds/all', limit: 5 },
   { category: 'pc', subCategory: 'pc-gaming', source: 'PC Gamer', url: 'https://www.pcgamer.com/rss/', limit: 4 },
   { category: 'pc', subCategory: 'hardware', source: 'عرب هاردوير', url: 'https://arabhardware.net/feed/', limit: 5 },
-  { category: 'pc', subCategory: 'ai-tech', source: 'عالم التقنية', url: 'https://www.tech-wd.com/wd/tag/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/feed/', limit: 4 },
   { category: 'pc', subCategory: 'hardware', source: 'VideoCardz', url: 'https://videocardz.com/rss-feed', limit: 4 },
   { category: 'pc', subCategory: 'hardware', source: 'TechPowerUp', url: 'https://www.techpowerup.com/rss/news', limit: 3 },
   { category: 'pc', subCategory: 'pc-gaming', source: 'Rock Paper Shotgun', url: 'https://www.rockpapershotgun.com/feed', limit: 3 },
@@ -42,7 +41,18 @@ const RSS_FEEDS = [
   { category: 'pc', subCategory: 'pc-gaming', source: 'DSOGaming', url: 'https://www.dsogaming.com/feed/', limit: 3 },
   { category: 'pc', subCategory: 'hardware', source: 'TechSpot', url: 'https://www.techspot.com/backend.xml', limit: 3 },
 
-  // 5. سيارات — 5 مصادر (أخبار ومراجعات)
+  // 5. الذكاء الاصطناعي والطباعة ثلاثية الأبعاد (AI & 3D Printing) — 9 مصادر متخصصة
+  { category: 'ai3d', subCategory: 'ai', source: 'عالم التقنية (AI)', url: 'https://www.tech-wd.com/wd/tag/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/feed/', limit: 5 },
+  { category: 'ai3d', subCategory: 'ai', source: 'TechCrunch AI', url: 'https://techcrunch.com/category/artificial-intelligence/feed/', limit: 4 },
+  { category: 'ai3d', subCategory: 'ai', source: 'The Verge AI', url: 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml', limit: 4 },
+  { category: 'ai3d', subCategory: 'ai', source: 'Ars Technica AI', url: 'https://arstechnica.com/ai/feed/', limit: 3 },
+  { category: 'ai3d', subCategory: 'ai', source: 'أخبار AI عربية', url: 'https://news.google.com/rss/search?q=%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1+%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A+OR+OpenAI+OR+Gemini+OR+Claude&hl=ar&gl=SA&ceid=SA:ar', limit: 4 },
+  { category: 'ai3d', subCategory: '3d-printing', source: '3D Printing Industry', url: 'https://3dprintingindustry.com/feed/', limit: 4 },
+  { category: 'ai3d', subCategory: '3d-printing', source: 'All3DP', url: 'https://all3dp.com/feed/', limit: 4 },
+  { category: 'ai3d', subCategory: '3d-printing', source: '3DPrint.com', url: 'https://3dprint.com/feed/', limit: 4 },
+  { category: 'ai3d', subCategory: '3d-printing', source: 'أخبار الطباعة 3D', url: 'https://news.google.com/rss/search?q=%223D+printing%22+OR+%223D+printer%22+OR+%22Bambu+Lab%22+OR+Prusa+OR+Creality&hl=en-US&gl=US&ceid=US:en', limit: 4 },
+
+  // 6. سيارات — 5 مصادر (أخبار ومراجعات)
   { category: 'cars', subCategory: 'car-news', source: 'عرب جي تي', url: 'https://arabgt.com/feed/', limit: 5 },
   { category: 'cars', subCategory: 'car-news', source: 'المربع نت', url: 'https://www.almuraba.net/feed/', limit: 5 },
   { category: 'cars', subCategory: 'car-news', source: 'Motor1 News', url: 'https://www.motor1.com/rss/news/all/', limit: 4 },
@@ -55,6 +65,7 @@ const FALLBACK_IMAGES = {
   reviews: './images/reviews.jpg',
   entertainment: './images/anime.jpg',
   pc: './images/pc.jpg',
+  ai3d: './images/ai.jpg',
   cars: './images/cars.jpg',
 };
 
@@ -318,6 +329,10 @@ function polishArabicJournalism(text, { isTitle = false } = {}) {
     [/أوبن كريتيك/g, 'OpenCritic'],
     [/روتن توماتوز/g, 'Rotten Tomatoes'],
     [/أوبن إيه آي/g, 'OpenAI'],
+    [/طباعة ثلاثية الابعاد/g, 'الطباعة ثلاثية الأبعاد'],
+    [/طابعة ثلاثية الابعاد/g, 'طابعة ثلاثية الأبعاد'],
+    [/طابعات ثلاثية الابعاد/g, 'طابعات ثلاثية الأبعاد'],
+    [/الطباعة 3D/g, 'الطباعة ثلاثية الأبعاد'],
     [/لالمعالج/g, 'للمعالج'],
     [/لالحاسوب/g, 'للحاسوب'],
     [/يقول التقرير أن/g, 'وفقاً لتقرير جديد،'],
@@ -374,7 +389,7 @@ async function rewriteBatchWithAIGateway(items) {
         {
           role: 'system',
           content:
-            'أنت محرر أخبار عربي محترف في منصة ألعاب وPC وترفيه وسيارات (ShinShadi Radar). أعد صياغة كل عنصر بأسلوب صحفي عربي سلس وجذاب وطبيعي (تجنب الترجمة الحرفية)، مع الحفاظ على أسماء الألعاب والأفلام والبطاقات والشركات العالمية بصيغتها المعروفة (مثل PlayStation, NVIDIA, RTX, Steam, GTA VI). أعد JSON بالصيغة: {"items":[{"i":0,"t":"عنوان عربي جذاب","e":"ملخص صحفي عربي","b":["فقرة عربية 1","فقرة عربية 2"]}]} بنفس عدد العناصر وترتيبها.',
+            'أنت محرر أخبار عربي محترف في منصة ألعاب وPC وذكاء اصطناعي وطباعة ثلاثية الأبعاد وترفيه وسيارات (ShinShadi Radar). أعد صياغة كل عنصر بأسلوب صحفي عربي سلس وجذاب وطبيعي (تجنب الترجمة الحرفية)، مع الحفاظ على أسماء الألعاب والأفلام والبطاقات والنماذج والشركات العالمية بصيغتها المعروفة (مثل PlayStation, NVIDIA, RTX, Steam, OpenAI, Claude, Gemini, Bambu Lab, Prusa, GTA VI). أعد JSON بالصيغة: {"items":[{"i":0,"t":"عنوان عربي جذاب","e":"ملخص صحفي عربي","b":["فقرة عربية 1","فقرة عربية 2"]}]} بنفس عدد العناصر وترتيبها.',
         },
         {
           role: 'user',
@@ -656,6 +671,43 @@ function detectEntertainmentSubCategory(feed, title, tags) {
   return feed.subCategory || 'anime';
 }
 
+const THREE_D_PRINTING_RE =
+  /\b(3d\s*print(?:er|ers|ing|ed)?|bambu\s*lab|prusa|creality|elegoo|anycubic|voron|bambulab|filament|resin\s*printer|fdm\s*printer|sla\s*printer|additive\s+manufacturing|extruder|hotend|slicer)\b|طباعة\s*ثلاثية|طابعة\s*ثلاثية|طابعات\s*ثلاثية|الطباعة\s*ثلاثية/;
+
+const AI_TOPIC_RE =
+  /\b(openai|chatgpt|gpt-?[45o]|claude\s*\d?|anthropic|gemini\s*(?:ai|pro|flash|ultra|\d)|deepseek|midjourney|sora|llama\s*\d|mistral|grok|artificial\s+intelligence|generative\s+ai|ai\s+model|ai\s+agent|large\s+language\s+model|llm|perplexity|hugging\s*face)\b|الذكاء\s*الاصطناعي|ذكاء\s*اصطناعي/;
+
+function resolveCategoryAndSubCategory(feed, title, excerpt, tags) {
+  const hay = `${title} ${tags.join(' ')}`.toLowerCase();
+  const fullHay = `${title} ${excerpt} ${tags.join(' ')}`.toLowerCase();
+
+  if (feed.category === 'ai3d') {
+    if (THREE_D_PRINTING_RE.test(fullHay)) {
+      return { category: 'ai3d', subCategory: '3d-printing' };
+    }
+    if (AI_TOPIC_RE.test(fullHay)) {
+      return { category: 'ai3d', subCategory: 'ai' };
+    }
+    return { category: 'ai3d', subCategory: feed.subCategory || 'ai' };
+  }
+
+  // Separate AI & 3D Printing out of PC and other non-review sections into dedicated ai3d section
+  if (feed.category !== 'reviews') {
+    if (THREE_D_PRINTING_RE.test(hay)) {
+      return { category: 'ai3d', subCategory: '3d-printing' };
+    }
+    if (feed.category === 'pc' && AI_TOPIC_RE.test(hay)) {
+      return { category: 'ai3d', subCategory: 'ai' };
+    }
+  }
+
+  if (feed.category === 'entertainment') {
+    return { category: 'entertainment', subCategory: detectEntertainmentSubCategory(feed, title, tags) };
+  }
+
+  return { category: feed.category, subCategory: feed.subCategory };
+}
+
 function parseRssItems(xml, feed) {
   const blocks = xml.match(/<item[\s>][\s\S]*?<\/item>|<entry[\s>][\s\S]*?<\/entry>/gi) || [];
   const items = [];
@@ -694,21 +746,21 @@ function parseRssItems(xml, feed) {
 
     const paragraphs = extractParagraphs(contentHtml, descriptionHtml, title);
     const excerpt = buildExcerpt(paragraphs, descriptionHtml, title);
-    const image = extractImage(block, `${contentHtml}\n${descriptionHtml}`, FALLBACK_IMAGES[feed.category]);
-
     const rawCategories = extractAllTags(block, 'category')
       .map((t) => t.replace(/^#/, '').replace(/\s+/g, '_').slice(0, 26))
       .filter((t) => t.length >= 2 && t.length <= 26);
 
-    const subCategory =
-      feed.category === 'entertainment'
-        ? detectEntertainmentSubCategory(feed, title, rawCategories)
-        : feed.subCategory;
+    const resolved = resolveCategoryAndSubCategory(feed, title, excerpt, rawCategories);
+    const category = resolved.category;
+    const subCategory = resolved.subCategory;
+    const image = extractImage(block, `${contentHtml}\n${descriptionHtml}`, FALLBACK_IMAGES[category] || FALLBACK_IMAGES.gaming);
 
     const tags = Array.from(new Set([...rawCategories.slice(0, 3), sourceName.replace(/\s+/g, '_')]));
     if (subCategory === 'manhwa' && !tags.includes('مانهوا')) tags.unshift('مانهوا');
     if (subCategory === 'manga' && !tags.includes('مانجا')) tags.unshift('مانجا');
     if (subCategory === 'car-review' && !tags.includes('مراجعة_سيارات')) tags.unshift('مراجعة_سيارات');
+    if (subCategory === '3d-printing' && !tags.includes('طباعة_3D')) tags.unshift('طباعة_3D');
+    if (subCategory === 'ai' && !tags.includes('ذكاء_اصطناعي')) tags.unshift('ذكاء_اصطناعي');
 
     const keyPoints = paragraphs
       .slice(0, 3)
@@ -717,7 +769,7 @@ function parseRssItems(xml, feed) {
     let score = null;
     let scoreScale = null;
     let verdict = null;
-    if (feed.category === 'reviews') {
+    if (category === 'reviews') {
       const m10 = `${title} ${excerpt}`.match(/\b(\d(?:\.\d)?|10)\s*\/\s*10\b/);
       if (m10) {
         score = parseFloat(m10[1]);
@@ -727,15 +779,15 @@ function parseRssItems(xml, feed) {
     }
 
     items.push({
-      id: makeStableId(`live-${feed.category}`, link || title),
-      category: feed.category,
+      id: makeStableId(`live-${category}`, link || title),
+      category,
       subCategory,
       ratingPlatform: feed.ratingPlatform || null,
       score,
       scoreScale,
       verdict,
       reviewCount: null,
-      mediaType: feed.category === 'reviews' ? 'game' : null,
+      mediaType: category === 'reviews' ? 'game' : null,
       isBreaking: false,
       isFeatured: false,
       date: dateObj.toISOString().slice(0, 10),
@@ -748,7 +800,7 @@ function parseRssItems(xml, feed) {
       body: paragraphs,
       tags,
       image,
-      fallbackImage: FALLBACK_IMAGES[feed.category],
+      fallbackImage: FALLBACK_IMAGES[category] || FALLBACK_IMAGES.gaming,
       source: sourceName,
       sourceUrl: /^https?:\/\//i.test(link) ? link : '',
       shares: 0,
@@ -1097,22 +1149,24 @@ export async function GET(request) {
     // Translate and editorially polish every non-Arabic article into natural Arabic
     const trStats = await ensureAllArabic(articles);
 
-    // Mark featured: newest gaming article with external image
+    // Mark featured: newest gaming article with external image (never from reviews)
     const featuredIdx = articles.findIndex(
       (a) => a.category === 'gaming' && a.image && a.image.startsWith('http')
     );
     if (featuredIdx >= 0) {
       articles[featuredIdx].isFeatured = true;
-    } else if (articles.length > 0) {
-      articles[0].isFeatured = true;
+    } else {
+      const firstNewsIdx = articles.findIndex((a) => a.category !== 'reviews');
+      if (firstNewsIdx >= 0) articles[firstNewsIdx].isFeatured = true;
     }
 
-    // Mark breaking across categories (2 per category, up to 10 total)
+    // Mark breaking across news categories only (keep reviews completely separate)
     const breakingPerCat = {};
     let breakingTotal = 0;
     for (const art of articles) {
+      if (art.category === 'reviews') continue;
       const count = breakingPerCat[art.category] || 0;
-      if (count < 2 && breakingTotal < 10) {
+      if (count < 2 && breakingTotal < 12) {
         art.isBreaking = true;
         breakingPerCat[art.category] = count + 1;
         breakingTotal += 1;

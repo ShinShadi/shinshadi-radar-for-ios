@@ -10,8 +10,8 @@
   "dir": "rtl",
   "icons": [
     {
-      "src": "./images/brand-icon.png",
-      "sizes": "290x290",
+      "src": "./images/brand-icon.png?v=2",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     }

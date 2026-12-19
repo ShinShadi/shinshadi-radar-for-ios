@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ShinShadi Radar | ألعاب فيديو • تقييمات • ترفيه • PC • سيارات</title>
-  <meta name="description" content="ShinShadi Radar — رادارك التكتيكي المباشر لأحدث أخبار ألعاب الفيديو، تقييمات Metacritic و OpenCritic و Rotten Tomatoes و IMDb، عالم الترفيه والسينما والأنمي والمانجا والمانهوا، الـ PC، والسيارات مع تحديث تلقائي كل 5 دقائق." />
-  <meta property="og:title" content="ShinShadi Radar | نبض الألعاب والترفيه والسيارات" />
-  <meta property="og:description" content="أخبار ألعاب الفيديو، التقييمات العالمية، السينما والأنمي والمانجا والمانهوا، الـ PC، والسيارات — تحديث حي كل 5 دقائق." />
-  <meta property="og:image" content="https://shinshadi-radar.vercel.app/images/og-brand.jpg" />
+  <title>ShinShadi Radar | ألعاب فيديو • تقييمات • ترفيه • PC • AI و 3D • سيارات</title>
+  <meta name="description" content="ShinShadi Radar — رادارك التكتيكي المباشر لأحدث أخبار ألعاب الفيديو، تقييمات Metacritic و OpenCritic و Rotten Tomatoes و IMDb، عالم الترفيه والسينما والأنمي والمانجا والمانهوا، الـ PC، الذكاء الاصطناعي والطباعة ثلاثية الأبعاد، والسيارات مع تحديث تلقائي كل 5 دقائق." />
+  <meta property="og:title" content="ShinShadi Radar | نبض الألعاب والتقنية والترفيه والسيارات" />
+  <meta property="og:description" content="أخبار ألعاب الفيديو، التقييمات العالمية، السينما والأنمي والمانجا والمانهوا، الـ PC، الذكاء الاصطناعي والطباعة ثلاثية الأبعاد، والسيارات — تحديث حي كل 5 دقائق." />
+  <meta property="og:image" content="https://shinshadi-radar.vercel.app/images/og-brand.jpg?v=2" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" type="image/png" href="./images/brand-icon.png" />
-  <link rel="apple-touch-icon" href="./images/brand-icon.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="./images/brand-icon.png?v=2" />
+  <link rel="shortcut icon" type="image/png" href="./images/brand-icon.png?v=2" />
+  <link rel="apple-touch-icon" sizes="512x512" href="./images/brand-icon.png?v=2" />
   <link rel="manifest" href="./manifest.json" />
   <meta name="theme-color" content="#060709" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -172,17 +173,17 @@
 
   <!-- Sticky Marathon Tactical Header -->
   <header class="sticky top-0 z-40 backdrop-blur-xl bg-ceramic/90 dark:bg-[#060709]/92 border-b border-slate-900/15 dark:border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
-      <!-- Brand Image Logo -->
-      <button type="button" id="brandHomeBtn" aria-label="ShinShadi Radar" class="flex items-center gap-2.5 group focus:outline-none cursor-pointer">
-        <div class="bg-[#060709] px-2 py-1 m-chamfer-sm dark:p-0 dark:bg-transparent transition-transform duration-300 group-hover:scale-[1.03]">
-          <img src="./images/brand-logo.png" alt="ShinShadi Radar" class="h-11 sm:h-14 w-auto object-contain select-none" />
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 sm:py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand Image Logo (+30% scale with balanced header proportions) -->
+      <button type="button" id="brandHomeBtn" aria-label="ShinShadi Radar" class="flex items-center gap-2.5 group focus:outline-none cursor-pointer shrink-0">
+        <div class="isolate dark:isolation-auto bg-[#060709] px-2.5 py-1 m-chamfer-sm dark:p-0 dark:bg-transparent transition-transform duration-300 group-hover:scale-[1.03]">
+          <img src="./images/brand-logo.png?v=2" alt="ShinShadi Radar" class="h-[57px] sm:h-[73px] max-w-[215px] sm:max-w-none w-auto object-contain select-none mix-blend-lighten" />
         </div>
       </button>
 
       <!-- Tactical Search Input -->
       <div class="order-3 md:order-2 w-full md:w-72 lg:w-80 relative">
-        <input id="searchInput" type="search" placeholder="ابحث في الأخبار، التقييمات، المانهوا، السيارات..." class="w-full bg-white dark:bg-carbon border border-slate-300 dark:border-slate-700/90 focus:border-slate-950 dark:focus:border-volt py-2 pr-10 pl-3 text-sm focus:outline-none transition" />
+        <input id="searchInput" type="search" placeholder="ابحث في الأخبار، التقييمات، AI، الطباعة 3D، السيارات..." class="w-full bg-white dark:bg-carbon border border-slate-300 dark:border-slate-700/90 focus:border-slate-950 dark:focus:border-volt py-2 pr-10 pl-3 text-sm focus:outline-none transition" />
         <svg class="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
       </div>
 
@@ -282,11 +283,11 @@
     <div class="h-[2px] w-full bg-gradient-to-l from-volt via-signal to-crimson"></div>
     <div class="max-w-7xl mx-auto py-7 px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600 dark:text-slate-400">
       <div class="flex items-center gap-3 flex-wrap justify-center sm:justify-start">
-        <div class="bg-[#060709] px-2 py-1 m-chamfer-sm shrink-0">
-          <img src="./images/brand-logo.png" alt="ShinShadi Radar" class="h-8 w-auto object-contain" />
+        <div class="isolate bg-[#060709] px-2.5 py-1 m-chamfer-sm shrink-0">
+          <img src="./images/brand-logo.png?v=2" alt="ShinShadi Radar" class="h-[42px] w-auto object-contain mix-blend-lighten" />
         </div>
         <span>•</span>
-        <span>IGN • GameSpot • Metacritic • OpenCritic • Rotten Tomatoes • IMDb • Anime &amp; Manhwa • PC • Cars</span>
+        <span>IGN • GameSpot • Metacritic • OpenCritic • Rotten Tomatoes • IMDb • Anime &amp; Manhwa • PC • AI &amp; 3D Printing • Cars</span>
       </div>
       <div class="flex items-center gap-4 font-bold">
         <button type="button" id="footerExportBtn" class="hover:text-crimson dark:hover:text-volt transition cursor-pointer">تصدير البيانات (JSON)</button>
@@ -369,10 +370,11 @@
             <label for="newCat" class="block text-xs font-bold mb-1">القسم الرئيسي</label>
             <select id="newCat" required class="w-full bg-slate-50 dark:bg-[#060709] border border-slate-300 dark:border-slate-700 p-2.5 text-sm font-bold">
               <option value="gaming">ألعاب فيديو</option>
-              <option value="reviews">تقييم ألعاب وسينما</option>
               <option value="entertainment">ترفيه (سينما • أنمي • مانجا • مانهوا)</option>
               <option value="pc">PC</option>
+              <option value="ai3d">الذكاء الاصطناعي والطباعة ثلاثية الأبعاد (AI &amp; 3D)</option>
               <option value="cars">سيارات</option>
+              <option value="reviews">تقييمات الألعاب والسينما (قسم مستقل)</option>
             </select>
           </div>
           <div>
@@ -423,36 +425,49 @@
       all: {
         label: 'الكل',
         code: 'ALL',
+        icon: './images/icons/all.png',
         badge: 'bg-slate-900/90 text-volt border-volt/40',
         hashtag: '#ShinShadi_Radar',
       },
       gaming: {
         label: 'ألعاب فيديو',
         code: 'GAMING',
+        icon: './images/icons/gaming.png',
         badge: 'bg-volt text-obsidian border-volt',
         hashtag: '#ألعاب_فيديو',
       },
       reviews: {
         label: 'تقييم ألعاب',
         code: 'SCORES',
+        icon: './images/icons/reviews.png',
         badge: 'bg-amber-400 text-obsidian border-amber-300',
         hashtag: '#تقييمات',
       },
       entertainment: {
         label: 'ترفيه',
         code: 'ENT',
+        icon: './images/icons/entertainment.png',
         badge: 'bg-synth/90 text-white border-synth',
         hashtag: '#ترفيه #أنمي #سينما',
       },
       pc: {
         label: 'PC',
         code: 'PC_SYS',
+        icon: './images/icons/pc.png',
         badge: 'bg-signal text-obsidian border-signal',
         hashtag: '#PC',
+      },
+      ai3d: {
+        label: 'AI وطباعة 3D',
+        code: 'AI_3D',
+        icon: './images/icons/ai3d.png',
+        badge: 'bg-emerald-400 text-obsidian border-emerald-400',
+        hashtag: '#ذكاء_اصطناعي #طباعة_ثلاثية_الأبعاد',
       },
       cars: {
         label: 'سيارات',
         code: 'AUTO',
+        icon: './images/icons/cars.png',
         badge: 'bg-crimson text-white border-crimson',
         hashtag: '#سيارات',
       },
@@ -475,6 +490,11 @@
         { id: 'manga', label: 'مانجا' },
         { id: 'manhwa', label: 'مانهوا كورية' },
       ],
+      ai3d: [
+        { id: 'all', label: 'الكل (AI + طباعة 3D)' },
+        { id: 'ai', label: 'الذكاء الاصطناعي (AI)' },
+        { id: '3d-printing', label: 'الطباعة ثلاثية الأبعاد (3D)' },
+      ],
       cars: [
         { id: 'all', label: 'كل السيارات' },
         { id: 'car-news', label: 'أخبار السيارات' },
@@ -496,6 +516,7 @@
       reviews: './images/reviews.jpg',
       entertainment: './images/anime.jpg',
       pc: './images/pc.jpg',
+      ai3d: './images/ai.jpg',
       cars: './images/cars.jpg',
     };
 
@@ -528,7 +549,7 @@
         scoreScale: '100',
         verdict: 'إشادة عالمية',
         mediaType: 'game',
-        isBreaking: true,
+        isBreaking: false,
         date: '2026-12-15',
         publishedAt: '2026-12-15T13:55:00Z',
         dateLabel: 'Metacritic Live',
@@ -579,6 +600,24 @@
         shares: 0,
       },
       {
+        id: 'seed-ai3d-1',
+        category: 'ai3d',
+        subCategory: 'ai',
+        isBreaking: true,
+        date: '2026-12-19',
+        publishedAt: '2026-12-19T13:43:00Z',
+        dateLabel: 'AI وطباعة 3D',
+        readTime: 'دقيقتان',
+        title: 'رادار الذكاء الاصطناعي والطباعة ثلاثية الأبعاد: أحدث النماذج والطابعات 3D',
+        excerpt: 'تغطية مخصصة تجمع أحدث أخبار الذكاء الاصطناعي (OpenAI و Gemini و Claude) مع أحدث الطابعات ثلاثية الأبعاد (Bambu Lab و Prusa و Creality).',
+        keyPoints: ['متابعة مباشرة لأخبار الذكاء الاصطناعي من TechCrunch و The Verge وعالم التقنية.', 'تغطية شاملة للطباعة ثلاثية الأبعاد من All3DP و 3D Printing Industry و 3DPrint.'],
+        body: ['قسم مستقل يجمع بين أخبار الذكاء الاصطناعي وتقنيات الطباعة ثلاثية الأبعاد مع فلاتر فرعية سريعة ومفصول عن باقي الأقسام.'],
+        tags: ['ذكاء_اصطناعي', 'طباعة_3D', 'ShinShadi_Radar'],
+        image: CATEGORY_IMAGES.ai3d,
+        source: 'ShinShadi AI & 3D',
+        shares: 0,
+      },
+      {
         id: 'seed-cars-1',
         category: 'cars',
         subCategory: 'car-review',
@@ -599,7 +638,7 @@
     ];
 
     const STORAGE_KEYS = {
-      articles: 'shinshadi_radar_v3_ar_articles',
+      articles: 'shinshadi_radar_v4_ar_articles',
       userArticles: 'shinshadi_radar_v2_user_articles',
       bookmarks: 'radar_shinshadi_bookmarks_v1',
       shares: 'radar_shinshadi_shares_v1',
@@ -754,8 +793,13 @@
     function getFilteredArticles() {
       let list = [...state.articles];
 
-      if (state.activeCategory !== 'all') {
-        list = list.filter((a) => a.category === state.activeCategory);
+      if (!state.showBookmarksOnly) {
+        if (state.activeCategory === 'all') {
+          // Keep Reviews completely separate from "All"
+          list = list.filter((a) => a.category !== 'reviews');
+        } else {
+          list = list.filter((a) => a.category === state.activeCategory);
+        }
       }
 
       if (state.activeSubFilter !== 'all' && !state.showBookmarksOnly) {
@@ -799,8 +843,9 @@
 
     function renderTicker() {
       const ticker = document.getElementById('breakingTicker');
-      const breaking = state.articles.filter((a) => a.isBreaking);
-      const items = breaking.length ? breaking : state.articles.slice(0, 6);
+      const newsOnly = state.articles.filter((a) => a.category !== 'reviews');
+      const breaking = newsOnly.filter((a) => a.isBreaking);
+      const items = breaking.length ? breaking : newsOnly.slice(0, 6);
       const htmlItems = items
         .map((a) => {
           const meta = CATEGORY_META[a.category] || CATEGORY_META.all;
@@ -820,23 +865,43 @@
 
     function renderCategoryTabs() {
       const container = document.getElementById('categoryTabs');
-      const keys = ['all', 'gaming', 'reviews', 'entertainment', 'pc', 'cars'];
-      container.innerHTML = keys
-        .map((k) => {
-          const active = state.activeCategory === k && !state.showBookmarksOnly;
-          const count = k === 'all' ? state.articles.length : state.articles.filter((a) => a.category === k).length;
-          const activeClasses =
-            'bg-slate-950 text-volt border-slate-950 dark:bg-volt dark:text-obsidian dark:border-volt shadow-sm';
-          const inactiveClasses =
-            'bg-white dark:bg-carbon text-slate-700 dark:text-slate-300 border-slate-300 dark:border-slate-800 hover:border-slate-950 dark:hover:border-volt';
-          return `
-            <button type="button" data-cat="${k}" class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 text-xs sm:text-sm font-black border transition cursor-pointer m-chamfer-sm ${active ? activeClasses : inactiveClasses}">
-              <span>${CATEGORY_META[k].label}</span>
-              <span class="text-[10px] font-mono px-1 ${active ? 'bg-volt/20 dark:bg-obsidian/15' : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400'}">${count}</span>
-            </button>
-          `;
-        })
-        .join('');
+      const newsKeys = ['all', 'gaming', 'entertainment', 'pc', 'ai3d', 'cars'];
+      const nonReviewCount = state.articles.filter((a) => a.category !== 'reviews').length;
+
+      const buildTabBtn = (k, isStandalone = false) => {
+        const active = state.activeCategory === k && !state.showBookmarksOnly;
+        const count =
+          k === 'all'
+            ? nonReviewCount
+            : state.articles.filter((a) => a.category === k).length;
+        const activeClasses = isStandalone
+          ? 'bg-amber-400 text-obsidian border-amber-400 shadow-sm'
+          : 'bg-slate-950 text-volt border-slate-950 dark:bg-volt dark:text-obsidian dark:border-volt shadow-sm';
+        const inactiveClasses = isStandalone
+          ? 'bg-amber-50/80 dark:bg-amber-400/10 text-amber-800 dark:text-amber-300 border-amber-400/60 dark:border-amber-400/40 hover:border-amber-400'
+          : 'bg-white dark:bg-carbon text-slate-700 dark:text-slate-300 border-slate-300 dark:border-slate-800 hover:border-slate-950 dark:hover:border-volt';
+        const countClasses = active
+          ? isStandalone
+            ? 'bg-obsidian/15 text-obsidian'
+            : 'bg-volt/20 dark:bg-obsidian/15'
+          : isStandalone
+            ? 'bg-amber-200/70 dark:bg-amber-400/20 text-amber-900 dark:text-amber-200'
+            : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400';
+
+        const meta = CATEGORY_META[k];
+        return `
+          <button type="button" data-cat="${k}" class="group/tab inline-flex items-center gap-2 pr-1.5 pl-2.5 sm:pr-2 sm:pl-3 py-1 text-xs sm:text-sm font-black border transition cursor-pointer m-chamfer-sm shrink-0 ${active ? activeClasses : inactiveClasses}">
+            <img src="${meta.icon}" alt="" aria-hidden="true" class="w-6 h-6 sm:w-7 sm:h-7 rounded-[4px] object-contain shrink-0 bg-[#0B0E15] ring-1 ${active ? 'ring-obsidian/35' : 'ring-slate-700/70'} transition-transform duration-200 group-hover/tab:scale-105" />
+            <span>${meta.label}</span>
+            <span class="text-[10px] font-mono px-1 ${countClasses}">${count}</span>
+          </button>
+        `;
+      };
+
+      const newsTabsHtml = newsKeys.map((k) => buildTabBtn(k, false)).join('');
+      const dividerHtml = '<span class="h-6 w-px bg-slate-300 dark:bg-slate-700 mx-1 shrink-0" aria-hidden="true"></span>';
+      const reviewsTabHtml = buildTabBtn('reviews', true);
+      container.innerHTML = newsTabsHtml + dividerHtml + reviewsTabHtml;
 
       document.getElementById('bookmarksCount').textContent = state.bookmarks.length;
       const bmBtn = document.getElementById('bookmarksFilterBtn');
@@ -995,6 +1060,9 @@
         const map = { cinema: 'سينما وأفلام', anime: 'أنمي', manga: 'مانجا', manhwa: 'مانهوا كورية' };
         return map[a.subCategory] || 'ترفيه';
       }
+      if (a.category === 'ai3d') {
+        return a.subCategory === '3d-printing' ? 'طباعة ثلاثية الأبعاد' : 'الذكاء الاصطناعي';
+      }
       if (a.category === 'cars') {
         return a.subCategory === 'car-review' ? 'مراجعة سيارة' : 'أخبار السيارات';
       }
@@ -1002,6 +1070,104 @@
         return a.mediaType === 'movie' ? 'تقييم فيلم' : 'تقييم لعبة';
       }
       return CATEGORY_META[a.category]?.label || '';
+    }
+
+    function renderReviewsList(grid, reviews) {
+      grid.className = 'flex flex-col gap-2.5';
+
+      const headerHtml = `
+        <div class="hidden md:grid grid-cols-12 items-center gap-4 px-4 py-2 bg-slate-200/80 dark:bg-[#0A0D14] border border-slate-300 dark:border-slate-800 text-[11px] font-mono font-extrabold text-slate-600 dark:text-slate-400">
+          <div class="col-span-1 text-center">#</div>
+          <div class="col-span-6">العمل والتفاصيل</div>
+          <div class="col-span-2 text-center">التقييم والمنصة</div>
+          <div class="col-span-3 text-left">مشاركة وتفاصيل</div>
+        </div>
+      `;
+
+      const rowsHtml = reviews
+        .map((a, idx) => {
+          const isBookmarked = state.bookmarks.includes(a.id);
+          const shares = getShareCount(a);
+          const fallbackImg = CATEGORY_IMAGES.reviews;
+          const scoreDisplay = formatScoreDisplay(a);
+          const scorePct = getScorePercent(a);
+          const platInfo = a.ratingPlatform ? PLATFORM_STYLE[a.ratingPlatform] : null;
+          const subLabel = getSubBadgeLabel(a);
+          const rankNum = String(idx + 1).padStart(2, '0');
+          const scoreColorText =
+            scorePct >= 80
+              ? 'text-slate-950 dark:text-volt border-volt'
+              : scorePct >= 65
+                ? 'text-sky-700 dark:text-signal border-signal'
+                : 'text-crimson border-crimson';
+          const scoreBarColor =
+            scorePct >= 80 ? 'bg-volt' : scorePct >= 65 ? 'bg-signal' : 'bg-crimson';
+
+          return `
+            <article class="group bg-white dark:bg-carbon border border-slate-300 dark:border-slate-800 hover:border-slate-950 dark:hover:border-volt transition-all duration-150 overflow-hidden">
+              <div class="p-3 sm:p-3.5 md:grid md:grid-cols-12 md:items-center gap-3 sm:gap-4 flex flex-col">
+                <!-- Rank + Thumb + Info -->
+                <div class="md:col-span-7 flex items-center gap-3 min-w-0">
+                  <div class="hidden md:flex w-10 shrink-0 items-center justify-center font-mono text-sm font-black ${idx < 3 ? 'text-crimson dark:text-volt' : 'text-slate-400 dark:text-slate-500'}">
+                    ${rankNum}
+                  </div>
+                  <div class="relative w-20 h-14 sm:w-24 sm:h-16 shrink-0 overflow-hidden bg-obsidian border border-slate-300 dark:border-slate-700 cursor-pointer" data-open-article="${escapeHtml(a.id)}">
+                    <img src="${escapeHtml(a.image || fallbackImg)}" alt="${escapeHtml(a.title)}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackImg}'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                    <span class="md:hidden absolute top-1 right-1 px-1 bg-obsidian/90 text-volt font-mono text-[10px] font-black">#${rankNum}</span>
+                  </div>
+                  <div class="min-w-0 flex-1 space-y-1">
+                    <div class="flex items-center gap-1.5 flex-wrap">
+                      <span class="px-1.5 py-0.5 text-[10px] font-black border bg-amber-400 text-obsidian border-amber-300">${escapeHtml(subLabel)}</span>
+                      ${platInfo ? `<span dir="ltr" class="font-mono px-1.5 py-0.5 text-[10px] font-black border ${platInfo.bg}">${escapeHtml(platInfo.label)}</span>` : ''}
+                      <span class="text-[11px] text-slate-500 dark:text-slate-400 font-semibold truncate">${escapeHtml(a.dateLabel)}${a.reviewCount ? ` • ${escapeHtml(a.reviewCount)} مراجعة` : ''}</span>
+                    </div>
+                    <h3 data-open-article="${escapeHtml(a.id)}" class="font-extrabold text-sm sm:text-[15px] leading-snug line-clamp-1 group-hover:text-crimson dark:group-hover:text-volt transition cursor-pointer">${escapeHtml(a.title)}</h3>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 line-clamp-1">${escapeHtml(a.excerpt)}</p>
+                  </div>
+                </div>
+
+                <!-- Score + Actions Row on Mobile / Separate Columns on Desktop -->
+                <div class="md:col-span-5 flex items-center justify-between md:grid md:grid-cols-5 gap-3 pt-2.5 md:pt-0 border-t md:border-t-0 border-slate-200 dark:border-slate-800">
+                  <!-- Score Box -->
+                  <div class="md:col-span-2 flex items-center md:justify-center">
+                    ${scoreDisplay ? `
+                      <div class="min-w-[96px] bg-slate-100 dark:bg-[#080A0F] border ${scoreColorText} px-2.5 py-1.5 text-center m-chamfer-sm">
+                        <div dir="ltr" class="font-mono text-lg font-black leading-none">${escapeHtml(scoreDisplay)}</div>
+                        ${a.verdict ? `<div class="text-[10px] font-bold text-slate-600 dark:text-slate-300 mt-1 truncate max-w-[115px]">${escapeHtml(a.verdict)}</div>` : ''}
+                        <div class="h-1 w-full bg-slate-300 dark:bg-slate-800 mt-1.5 overflow-hidden">
+                          <div class="h-full ${scoreBarColor}" style="width: ${scorePct}%"></div>
+                        </div>
+                      </div>
+                    ` : `
+                      <span class="px-2.5 py-1 text-xs font-mono font-bold bg-slate-100 dark:bg-[#080A0F] border border-slate-300 dark:border-slate-700 text-slate-500 dark:text-slate-400">مراجعة</span>
+                    `}
+                  </div>
+
+                  <!-- Quick Actions -->
+                  <div class="md:col-span-3 flex items-center justify-end gap-1.5 flex-wrap">
+                    <button type="button" data-bookmark="${escapeHtml(a.id)}" title="حفظ التقييم" class="p-1.5 bg-slate-100 dark:bg-panel border border-slate-300 dark:border-slate-700 hover:border-volt transition cursor-pointer ${isBookmarked ? 'text-amber-500 dark:text-volt' : 'text-slate-500 dark:text-slate-300'}">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="${isBookmarked ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+                    </button>
+                    <button type="button" data-share-x="${escapeHtml(a.id)}" title="نشر على X" class="inline-flex items-center gap-1 px-2 py-1.5 bg-obsidian hover:bg-slate-800 border border-slate-700 text-white text-xs font-black transition cursor-pointer">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                      <span class="hidden sm:inline">X</span>
+                    </button>
+                    <button type="button" data-share-wa="${escapeHtml(a.id)}" title="نشر على واتساب" class="inline-flex items-center gap-1 px-2 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black transition cursor-pointer">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391.203 0 .406.016.578.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.656.188.328.828 1.359 1.781 2.203 1.219 1.094 2.25 1.438 2.578 1.594.328.156.516.141.703-.078.188-.219.813-.938 1.031-1.266.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/></svg>
+                    </button>
+                    <button type="button" data-copy-share="${escapeHtml(a.id)}" title="نسخ ملخص النشر" class="p-1.5 bg-slate-200 dark:bg-panel hover:bg-slate-300 dark:hover:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 transition cursor-pointer">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                    </button>
+                    <button type="button" data-open-article="${escapeHtml(a.id)}" class="px-2.5 py-1.5 bg-slate-950 text-volt dark:bg-volt dark:text-obsidian text-xs font-black hover:opacity-90 transition cursor-pointer m-chamfer-sm" title="${shares} مشاركة">التفاصيل</button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+
+      grid.innerHTML = headerHtml + rowsHtml;
     }
 
     function renderGrid(filtered) {
@@ -1013,7 +1179,7 @@
       if (state.showBookmarksOnly) {
         heading.textContent = 'الأخبار والتقييمات المحفوظة';
       } else if (state.activeCategory === 'reviews') {
-        heading.textContent = 'تقييمات الألعاب والسينما والأفلام';
+        heading.textContent = 'قائمة تقييمات الألعاب والسينما والأفلام';
       } else if (state.activeCategory !== 'all') {
         heading.textContent = `قسم ${CATEGORY_META[state.activeCategory].label}`;
       } else {
@@ -1039,6 +1205,13 @@
         grid.innerHTML = '';
         return;
       }
+
+      if (state.activeCategory === 'reviews' && !state.showBookmarksOnly) {
+        renderReviewsList(grid, cards);
+        return;
+      }
+
+      grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5';
 
       grid.innerHTML = cards
         .map((a) => {
@@ -1595,7 +1768,14 @@
         const newArt = {
           id: 'art-' + Date.now(),
           category: cat,
-          subCategory: cat === 'reviews' ? 'game-review' : cat === 'cars' ? 'car-news' : 'news',
+          subCategory:
+            cat === 'reviews'
+              ? 'game-review'
+              : cat === 'cars'
+                ? 'car-news'
+                : cat === 'ai3d'
+                  ? 'ai'
+                  : 'news',
           score: scoreVal,
           scoreScale: scoreVal !== null ? (scoreVal <= 10 ? '10' : '100') : null,
           verdict: scoreVal !== null ? 'تقييم ShinShadi' : null,
