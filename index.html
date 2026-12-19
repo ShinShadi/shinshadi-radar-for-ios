@@ -172,41 +172,42 @@
   </div>
 
   <!-- Sticky Marathon Tactical Header -->
-  <header class="sticky top-0 z-40 backdrop-blur-xl bg-ceramic/90 dark:bg-[#060709]/92 border-b border-slate-900/15 dark:border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 sm:py-3 flex flex-wrap items-center justify-between gap-3">
-      <!-- Brand Image Logo (+30% scale with balanced header proportions) -->
-      <button type="button" id="brandHomeBtn" aria-label="ShinShadi Radar" class="flex items-center gap-2.5 group focus:outline-none cursor-pointer shrink-0">
-        <div class="isolate dark:isolation-auto bg-[#060709] px-2.5 py-1 m-chamfer-sm dark:p-0 dark:bg-transparent transition-transform duration-300 group-hover:scale-[1.03]">
-          <img src="./images/brand-logo.png?v=2" alt="ShinShadi Radar" class="h-[57px] sm:h-[73px] max-w-[215px] sm:max-w-none w-auto object-contain select-none mix-blend-lighten" />
+  <header class="sticky top-0 z-40 border-b border-slate-900/15 dark:border-slate-800 shadow-lg shadow-black/25">
+    <!-- Pure Black Brand Bar -->
+    <div class="bg-black text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 sm:py-3 flex flex-wrap md:flex-nowrap items-center justify-between gap-3 lg:gap-6">
+        <!-- Brand Image Logo (Seamless on pure black bar) -->
+        <button type="button" id="brandHomeBtn" aria-label="ShinShadi Radar" class="flex items-center group focus:outline-none cursor-pointer shrink-0">
+          <img src="./images/brand-logo.png?v=3" alt="ShinShadi Radar" class="h-[52px] sm:h-[68px] lg:h-[74px] max-w-[56vw] sm:max-w-none w-auto object-contain select-none transition-transform duration-300 group-hover:scale-[1.02]" />
+        </button>
+
+        <!-- Tactical Search Input -->
+        <div class="order-3 md:order-2 w-full md:flex-1 md:max-w-md relative">
+          <input id="searchInput" type="search" placeholder="ابحث في الأخبار، التقييمات، AI، الطباعة 3D، السيارات..." class="w-full h-10 bg-[#0D1017] border border-slate-800 hover:border-slate-700 focus:border-volt text-slate-100 placeholder:text-slate-400 pr-10 pl-3 text-sm focus:outline-none transition" />
+          <svg class="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
         </div>
-      </button>
 
-      <!-- Tactical Search Input -->
-      <div class="order-3 md:order-2 w-full md:w-72 lg:w-80 relative">
-        <input id="searchInput" type="search" placeholder="ابحث في الأخبار، التقييمات، AI، الطباعة 3D، السيارات..." class="w-full bg-white dark:bg-carbon border border-slate-300 dark:border-slate-700/90 focus:border-slate-950 dark:focus:border-volt py-2 pr-10 pl-3 text-sm focus:outline-none transition" />
-        <svg class="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-      </div>
+        <!-- Command Actions -->
+        <div class="order-2 md:order-3 flex items-center gap-2 shrink-0">
+          <button type="button" id="openPublishBtn" class="inline-flex items-center gap-1.5 h-10 px-3 sm:px-4 bg-volt text-obsidian hover:bg-[#d8ff33] font-black text-xs sm:text-sm shadow-md shadow-volt/15 transition cursor-pointer m-chamfer-sm">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg>
+            <span>نشر خبر</span>
+          </button>
 
-      <!-- Command Actions -->
-      <div class="order-2 md:order-3 flex items-center gap-2">
-        <button type="button" id="openPublishBtn" class="inline-flex items-center gap-1.5 px-3.5 py-2 bg-slate-950 text-volt dark:bg-volt dark:text-obsidian hover:opacity-90 font-black text-xs sm:text-sm shadow-md shadow-volt/15 transition cursor-pointer m-chamfer-sm">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg>
-          <span>نشر خبر</span>
-        </button>
+          <button type="button" id="openDevToolsBtn" title="تصدير قاعدة الأخبار JSON" class="h-10 w-10 inline-flex items-center justify-center bg-[#0D1017] hover:border-volt border border-slate-800 text-slate-200 hover:text-volt transition cursor-pointer">
+            <svg class="w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><path d="m8 11 4 4 4-4"/><path d="M8 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-4"/></svg>
+          </button>
 
-        <button type="button" id="openDevToolsBtn" title="تصدير قاعدة الأخبار JSON" class="p-2 bg-white dark:bg-carbon hover:border-slate-950 dark:hover:border-volt border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 transition cursor-pointer">
-          <svg class="w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><path d="m8 11 4 4 4-4"/><path d="M8 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-4"/></svg>
-        </button>
-
-        <button type="button" id="themeToggleBtn" title="تبديل المظهر (ليلي / معملي فاتح)" class="p-2 bg-white dark:bg-carbon hover:border-slate-950 dark:hover:border-volt border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 transition cursor-pointer">
-          <svg id="sunIcon" class="w-4 h-4 sm:w-5 sm:h-5 hidden dark:block text-volt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          <svg id="moonIcon" class="w-4 h-4 sm:w-5 sm:h-5 block dark:hidden text-slate-900" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-        </button>
+          <button type="button" id="themeToggleBtn" title="تبديل المظهر (ليلي / معملي فاتح)" class="h-10 w-10 inline-flex items-center justify-center bg-[#0D1017] hover:border-volt border border-slate-800 text-slate-200 hover:text-volt transition cursor-pointer">
+            <svg id="sunIcon" class="w-4 h-4 sm:w-5 sm:h-5 hidden dark:block text-volt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg id="moonIcon" class="w-4 h-4 sm:w-5 sm:h-5 block dark:hidden text-volt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </button>
+        </div>
       </div>
     </div>
 
     <!-- Main Category Navigation Bar -->
-    <div class="border-t border-slate-200 dark:border-slate-800/80 bg-white/70 dark:bg-[#0A0C12]/90">
+    <div class="border-t border-slate-800/90 backdrop-blur-xl bg-white/92 dark:bg-[#0A0C12]/95">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-3 overflow-x-auto">
         <div id="categoryTabs" class="flex items-center gap-1.5 sm:gap-2 shrink-0"></div>
         <div class="flex items-center gap-2 shrink-0">
@@ -279,18 +280,16 @@
   </main>
 
   <!-- Marathon Industrial Footer -->
-  <footer class="border-t border-slate-300 dark:border-slate-800 mt-14 bg-white/80 dark:bg-[#090B10]">
+  <footer class="border-t border-slate-800 mt-14 bg-black text-slate-400">
     <div class="h-[2px] w-full bg-gradient-to-l from-volt via-signal to-crimson"></div>
-    <div class="max-w-7xl mx-auto py-7 px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600 dark:text-slate-400">
+    <div class="max-w-7xl mx-auto py-7 px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
       <div class="flex items-center gap-3 flex-wrap justify-center sm:justify-start">
-        <div class="isolate bg-[#060709] px-2.5 py-1 m-chamfer-sm shrink-0">
-          <img src="./images/brand-logo.png?v=2" alt="ShinShadi Radar" class="h-[42px] w-auto object-contain mix-blend-lighten" />
-        </div>
+        <img src="./images/brand-logo.png?v=3" alt="ShinShadi Radar" class="h-[44px] w-auto object-contain shrink-0" />
         <span>•</span>
         <span>IGN • GameSpot • Metacritic • OpenCritic • Rotten Tomatoes • IMDb • Anime &amp; Manhwa • PC • AI &amp; 3D Printing • Cars</span>
       </div>
       <div class="flex items-center gap-4 font-bold">
-        <button type="button" id="footerExportBtn" class="hover:text-crimson dark:hover:text-volt transition cursor-pointer">تصدير البيانات (JSON)</button>
+        <button type="button" id="footerExportBtn" class="hover:text-volt transition cursor-pointer">تصدير البيانات (JSON)</button>
         <button type="button" id="footerResetBtn" class="hover:text-crimson transition cursor-pointer">تحديث وإعادة تعيين</button>
       </div>
     </div>
